@@ -75,38 +75,6 @@ main:has(#second:checked, #first:checked, #close:checked) section.sign > svg > g
 section.sign {
   animation: none !important;
 }
-footer {
-  display: flex;
-  justify-content: space-between;
-  padding: 8px 12px;
-  align-items: center;
-  background: #181516;
-  font: 18px "Oswald";
-}
-footer label {
-  position: relative;
-  padding: 6px 10px;
-  cursor: pointer;
-}
-#stop {
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-label:has(#stop:checked) span,
-label:not(:has(#stop:checked)) b {
-  display: none;
-}
-form:has(#stop:checked) * {
-  animation-play-state: paused !important;
-}
-footer button {
-  background: none;
-  border: 0;
-  color: inherit;
-  font: inherit;
-}
-
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -146,9 +114,6 @@ footer button {
 }
 .sign {
   grid-area: sign;
-}
-footer button:focus-visible {
-  outline: 3px dashed #ffe749;
 }
 @media (min-width: 600px) {
   main {

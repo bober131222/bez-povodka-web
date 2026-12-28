@@ -1181,13 +1181,6 @@ section:has(#snack-5-switch:checked) .snack-5-art .flake {
   animation-duration: 0.9s !important;
 }
 
-/* При ручной паузе лай всё равно виден. */
-form:has(#stop:checked) .dogs:has(#left-dog-switch:checked) .left-dog-art .bark,
-form:has(#stop:checked) .dogs:has(#right-dog-switch:checked) .right-dog-art .bark {
-  animation: none;
-  opacity: 1;
-  scale: 1;
-}
 @media (prefers-reduced-motion: reduce) {
   form main * {
     animation-play-state: paused !important;
@@ -1198,11 +1191,5 @@ form:has(#stop:checked) .dogs:has(#right-dog-switch:checked) .right-dog-art .bar
   .tickets .strip {
     animation: none !important;
     opacity: 1;
-  }
-  footer label {
-    display: none;
-  }
-  footer {
-    justify-content: flex-end;
   }
 }

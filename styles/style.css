@@ -2,8 +2,1209 @@
 @import url("./fonts.css");
 @import url("./layout.css");
 
-/* Основные стили проекта. */
-body {
-  font-family: "Oswald", system-ui, sans-serif;
-  line-height: 1.5;
+/* Движения ушей, глаз и морд собак. */
+@keyframes motion-1 {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(9deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-9deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes motion-2 {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(8deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-8deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes motion-3 {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes motion-4 {
+  0% {
+    transform: translate(0px, 0px);
+  }
+  25% {
+    transform: translate(6px, 0px);
+  }
+  50% {
+    transform: translate(0px, 0px);
+  }
+  75% {
+    transform: translate(-6px, 0px);
+  }
+  100% {
+    transform: translate(0px, 0px);
+  }
+}
+@keyframes motion-5 {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    opacity: 1;
+  }
+  31% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    opacity: 1;
+  }
+  36% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1, 0.03);
+    opacity: 1;
+  }
+  40% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(0deg) scale(1, 1);
+    opacity: 1;
+  }
+}
+@keyframes motion-6 {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(7deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-7deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+@keyframes motion-7 {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  25% {
+    transform: translate(6px, 0px) rotate(3deg);
+  }
+  50% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  75% {
+    transform: translate(-6px, 0px) rotate(-3deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+}
+@keyframes motion-8 {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  25% {
+    transform: translate(6px, 0px) rotate(-4deg);
+  }
+  50% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  75% {
+    transform: translate(-6px, 0px) rotate(4deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+}
+body:has(#split:target) a[href="#split"] {
+  background: #fff257;
+  color: #171715;
+}
+#split0:checked ~ svg .poptotal {
+  opacity: 0;
+}
+#split0:checked ~ svg .popsheet0 > .mv,
+#split0:checked ~ svg .popsheet1 > .mv {
+  animation-duration: 2.55s !important;
+}
+#split0:checked ~ svg .split0 {
+  opacity: 1;
+  scale: 1;
+}
+#split1:checked ~ svg .popguest0 {
+  opacity: 0;
+}
+#split1:checked ~ svg .popSharik .mv {
+  animation-duration: 0.73s !important;
+}
+#split1:checked ~ svg .split1 {
+  opacity: 1;
+  scale: 1;
+}
+#split2:checked ~ svg .popguest1 {
+  opacity: 0;
+}
+#split2:checked ~ svg .popRex .mv {
+  animation-duration: 0.84s !important;
+}
+#split2:checked ~ svg .split2 {
+  opacity: 1;
+  scale: 1;
+}
+#split3:checked ~ svg .popfood0 {
+  opacity: 0;
+}
+#split3:checked ~ svg .split3 {
+  opacity: 1;
+  scale: 1;
+}
+#split4:checked ~ svg .popfood1 {
+  opacity: 0;
+}
+#split4:checked ~ svg .split4 {
+  opacity: 1;
+  scale: 1;
+}
+#split5:checked ~ svg .poppay0 {
+  opacity: 0;
+}
+#split5:checked ~ svg .split5 {
+  opacity: 1;
+  scale: 1;
+}
+#split6:checked ~ svg .poppay1 {
+  opacity: 0;
+}
+#split6:checked ~ svg .split6 {
+  opacity: 1;
+  scale: 1;
+}
+* {
+  box-sizing: border-box;
+}
+.fx {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: var(--a) var(--t) ease-in-out var(--d) infinite;
+}
+@keyframes chew {
+  0%,
+  70%,
+  100% {
+    scale: 1;
+  }
+  79% {
+    scale: 1.14 0.75;
+  }
+  87% {
+    scale: 0.91 1.12;
+  }
+}
+@keyframes bark {
+  0%,
+  10%,
+  42%,
+  100% {
+    opacity: 0;
+    scale: 0.25;
+  }
+  14%,
+  31% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes wave {
+  0%,
+  100% {
+    scale: 1 0.15;
+  }
+  50% {
+    scale: 1 1;
+  }
+}
+@keyframes spin {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes sweep {
+  0%,
+  100% {
+    translate: 0 -44px;
+  }
+  50% {
+    translate: 0 48px;
+  }
+}
+@keyframes line {
+  to {
+    translate: -720px 0;
+  }
+}
+@keyframes walk {
+  0%,
+  11%,
+  60%,
+  100% {
+    opacity: 0;
+  }
+  12%,
+  44% {
+    opacity: 1;
+  }
+}
+@keyframes wipe {
+  0%,
+  7%,
+  100% {
+    clip-path: inset(0 100% 0 0);
+  }
+  36%,
+  91% {
+    clip-path: inset(0);
+  }
+}
+@keyframes scratch {
+  0%,
+  100% {
+    rotate: -25deg;
+  }
+  16% {
+    rotate: 45deg;
+  }
+  33% {
+    rotate: -18deg;
+  }
+  56% {
+    rotate: 110deg;
+  }
+  74% {
+    rotate: 72deg;
+  }
+}
+@keyframes heat {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    translate: 15px -44px;
+    opacity: 0;
+  }
+}
+@keyframes clack {
+  0%,
+  64%,
+  100% {
+    rotate: 0deg;
+  }
+  69% {
+    rotate: 16deg;
+  }
+  76% {
+    rotate: -12deg;
+  }
+  87% {
+    rotate: 4deg;
+  }
+}
+.spin,
+.line {
+  animation-timing-function: linear;
+}
+.tone {
+  transform-origin: top right;
+}
+.click {
+  cursor: pointer;
+}
+.click:focus-visible {
+  outline: 5px dashed #f43;
+}
+.tear {
+  transition: 0.55s;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Краны и миски. */
+@keyframes pour {
+  0%,
+  9%,
+  49%,
+  100% {
+    scale: 1 0;
+  }
+  17%,
+  43% {
+    scale: 1 1;
+  }
+}
+@keyframes pull {
+  0%,
+  5%,
+  50%,
+  100% {
+    rotate: 0deg;
+  }
+  14%,
+  41% {
+    rotate: -24deg;
+  }
+}
+@keyframes fill {
+  0%,
+  16%,
+  96%,
+  100% {
+    scale: 0;
+  }
+  42%,
+  87% {
+    scale: 1;
+  }
+}
+@keyframes toast {
+  0%,
+  54%,
+  88%,
+  100% {
+    translate: 0 0;
+  }
+  66%,
+  73% {
+    translate: var(--dir) -32px;
+  }
+  69% {
+    translate: var(--dir) -26px;
+  }
+}
+@keyframes cheers {
+  0%,
+  62%,
+  83%,
+  100% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  67%,
+  77% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes nibble {
+  0%,
+  65%,
+  100% {
+    translate: 0 0;
+  }
+  76% {
+    translate: 0 -11px;
+    rotate: 8deg;
+  }
+}
+.pour {
+  transform-origin: center top;
+}
+.pull {
+  transform-origin: center bottom;
+}
+.empty {
+  opacity: 0;
+}
+
+/* Бармен и бутылки. */
+@keyframes look {
+  0%,
+  35%,
+  100% {
+    translate: -7px 0;
+  }
+  48%,
+  84% {
+    translate: 7px 2px;
+  }
+}
+@keyframes wink {
+  0%,
+  55%,
+  62%,
+  100% {
+    scale: 1;
+  }
+  59% {
+    scale: 1 0.06;
+  }
+}
+@keyframes ears {
+  0%,
+  50%,
+  78%,
+  100% {
+    rotate: 0deg;
+  }
+  58%,
+  70% {
+    rotate: 14deg;
+  }
+  64% {
+    rotate: -6deg;
+  }
+}
+@keyframes nose {
+  0%,
+  65%,
+  100% {
+    scale: 1;
+  }
+  69%,
+  79% {
+    scale: 1.18 0.91;
+  }
+}
+@keyframes bob {
+  0%,
+  100% {
+    translate: 0 2px;
+    rotate: -3deg;
+  }
+  48% {
+    translate: 0 -9px;
+    rotate: 3deg;
+  }
+}
+@keyframes polish {
+  0%,
+  100% {
+    translate: -46px 4px;
+    rotate: -16deg;
+  }
+  50% {
+    translate: 40px -13px;
+    rotate: 14deg;
+  }
+}
+@keyframes shake {
+  0%,
+  68%,
+  100% {
+    translate: 0 0;
+    rotate: -14deg;
+  }
+  12%,
+  34%,
+  56% {
+    translate: 29px -32px;
+    rotate: 16deg;
+  }
+  23%,
+  45% {
+    translate: -20px 6px;
+    rotate: -28deg;
+  }
+}
+@keyframes ladle {
+  0%,
+  100% {
+    translate: -60px 5px;
+  }
+  50% {
+    translate: 54px -15px;
+    rotate: 17deg;
+  }
+}
+@keyframes bubble {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  90% {
+    translate: 3px -28px;
+    opacity: 0;
+  }
+}
+@keyframes cork {
+  0%,
+  60%,
+  100% {
+    translate: 0 0;
+  }
+  68% {
+    translate: 2px -15px;
+    rotate: 12deg;
+  }
+  78% {
+    translate: -1px 2px;
+  }
+}
+@keyframes gleam {
+  0%,
+  42%,
+  83%,
+  100% {
+    opacity: 0;
+    scale: 0.1;
+  }
+  63% {
+    opacity: 1;
+    scale: 1;
+    rotate: 70deg;
+  }
+}
+@keyframes licklip {
+  0%,
+  64%,
+  100% {
+    scale: 1 0.45;
+  }
+  77% {
+    scale: 1 1.1;
+  }
+}
+.licklip,
+.ears {
+  transform-origin: top center;
+}
+.btl {
+  transform-origin: bottom center;
+}
+.answer {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.story * {
+  pointer-events: none;
+}
+.turn,
+.cloth,
+.slurp,
+.cap,
+.zap,
+.guest,
+.reach,
+.thief,
+.loot,
+.paid,
+.sign,
+.closed,
+.open,
+.ear-1 {
+  animation-duration: 12s;
+  animation-iteration-count: infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.slurp {
+  animation-name: slurp;
+  transform-origin: top center;
+}
+.cloth {
+  animation-name: cloth;
+}
+.turn {
+  animation-name: turn;
+}
+.ear-1 {
+  animation-name: ouch !important;
+  animation-delay: 0s !important;
+  animation-duration: 12s !important;
+}
+@keyframes cloth {
+  0%,
+  11%,
+  27%,
+  100% {
+    translate: 0 0;
+  }
+  15%,
+  24% {
+    translate: 87px 28px;
+  }
+}
+@keyframes slurp {
+  0%,
+  14%,
+  25%,
+  100% {
+    scale: 1 0;
+  }
+  18%,
+  23% {
+    scale: 1 1;
+  }
+  20% {
+    scale: 0.88 0.75;
+  }
+}
+@keyframes turn {
+  0%,
+  30%,
+  42%,
+  55%,
+  76%,
+  100% {
+    transform: none;
+  }
+  34%,
+  37% {
+    transform: translate(16px, -6px) rotate(9deg);
+  }
+  61%,
+  72% {
+    transform: translate(-26px, 1px) skewY(-6deg) rotate(-9deg);
+  }
+}
+@keyframes ouch {
+  0%,
+  32%,
+  43%,
+  100% {
+    rotate: 0deg;
+  }
+  34%,
+  39% {
+    rotate: 31deg;
+  }
+  36% {
+    rotate: -12deg;
+  }
+}
+.cap {
+  animation-name: cap;
+}
+.zap {
+  animation-name: zap;
+}
+@keyframes cap {
+  0%,
+  25%,
+  40%,
+  100% {
+    opacity: 0;
+  }
+  26% {
+    opacity: 1;
+    translate: 0 0;
+  }
+  30% {
+    translate: 36px -117px;
+    rotate: 75deg;
+  }
+  33% {
+    translate: 78px -83px;
+    rotate: 162deg;
+  }
+  39% {
+    translate: 39px 80px;
+    rotate: 290deg;
+    opacity: 1;
+  }
+}
+@keyframes zap {
+  0%,
+  32%,
+  40%,
+  100% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  34%,
+  37% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.guest {
+  animation-name: peek;
+}
+.reach {
+  animation-name: reach;
+  transform-origin: left center;
+}
+@keyframes peek {
+  0%,
+  39%,
+  60%,
+  100% {
+    translate: -244px 0;
+  }
+  45%,
+  55% {
+    translate: 0 0;
+  }
+}
+@keyframes reach {
+  0%,
+  45%,
+  56%,
+  100% {
+    scale: 0 1;
+  }
+  50%,
+  54% {
+    scale: 1 1;
+  }
+}
+.thief {
+  animation-name: steal;
+}
+.loot {
+  animation-name: grab;
+}
+@keyframes steal {
+  0%,
+  56%,
+  75%,
+  100% {
+    translate: 210px 0;
+  }
+  64%,
+  68% {
+    translate: 0 0;
+  }
+}
+@keyframes grab {
+  0%,
+  66%,
+  100% {
+    translate: 0 0;
+  }
+  73%,
+  96% {
+    translate: 252px -20px;
+  }
+  97% {
+    translate: 252px 0;
+  }
+}
+.paid {
+  animation-name: pay;
+}
+.sign {
+  animation-name: flip;
+}
+/* Оплата и вывеска. */
+@keyframes pay {
+  0%,
+  76%,
+  97%,
+  100% {
+    opacity: 0;
+    scale: 1.6;
+  }
+  79%,
+  96% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes flip {
+  0%,
+  80%,
+  87%,
+  95%,
+  100% {
+    scale: 1;
+  }
+  83%,
+  98% {
+    scale: 1 0;
+  }
+}
+.closed {
+  animation-name: closed;
+}
+.open {
+  animation-name: open;
+}
+@keyframes closed {
+  0%,
+  82.9%,
+  98.1%,
+  100% {
+    opacity: 0;
+  }
+  83%,
+  98% {
+    opacity: 1;
+  }
+}
+@keyframes open {
+  0%,
+  82.9%,
+  98.1%,
+  100% {
+    opacity: 1;
+  }
+  83%,
+  98% {
+    opacity: 0;
+  }
+}
+main:has(#second:checked) .closed,
+main:has(#second:checked) .paid {
+  animation: none;
+  opacity: 1;
+}
+main:has(#second:checked) .open {
+  animation: none;
+  opacity: 0;
+}
+main:has(#second:checked) .sign {
+  animation: none;
+}
+main {
+  overflow: hidden;
+}
+.story {
+  pointer-events: none;
+}
+.fx.loot {
+  animation: grab 12s infinite !important;
+}
+@keyframes lip {
+  0%,
+  14%,
+  25%,
+  100% {
+    opacity: 1;
+  }
+  15%,
+  24% {
+    opacity: 0;
+  }
+}
+.restlip {
+  animation: lip 12s infinite;
+}
+@keyframes flake {
+  0%,
+  37%,
+  100% {
+    opacity: 0;
+    translate: 0 0;
+  }
+  9% {
+    opacity: 1;
+  }
+  32% {
+    opacity: 0.9;
+    translate: var(--dx) var(--dy);
+    rotate: 163deg;
+  }
+}
+@keyframes nib {
+  0%,
+  7%,
+  100% {
+    clip-path: inset(0);
+  }
+  10%,
+  70% {
+    clip-path: polygon(0 0, 79% 0, 76% 11%, 82% 22%, 74% 36%, 85% 48%, 78% 66%, 86% 72%, 79% 100%, 0 100%);
+  }
+}
+@keyframes print1 {
+  0%,
+  62%,
+  99%,
+  100% {
+    opacity: 0;
+    scale: 1.6;
+  }
+  65%,
+  96% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes print2 {
+  0%,
+  70%,
+  99%,
+  100% {
+    opacity: 0;
+    scale: 1.6;
+  }
+  73%,
+  96% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes strip {
+  0%,
+  70%,
+  100% {
+    rotate: 0deg;
+  }
+  75% {
+    rotate: -5deg;
+  }
+  81% {
+    rotate: 6deg;
+  }
+  88% {
+    rotate: -2deg;
+  }
+}
+@keyframes fold {
+  0%,
+  55%,
+  100% {
+    scale: 0.1;
+  }
+  73% {
+    scale: 1;
+  }
+}
+@keyframes tally {
+  0%,
+  62%,
+  100% {
+    scale: 1;
+  }
+  65%,
+  73% {
+    scale: 1.14;
+  }
+  68%,
+  78% {
+    scale: 0.98;
+  }
+}
+@keyframes ripoff {
+  0%,
+  85% {
+    translate: 0 0;
+    opacity: 1;
+  }
+  89% {
+    rotate: 4deg;
+    translate: 2px 16px;
+  }
+  94% {
+    translate: 20px 195px;
+    rotate: -14deg;
+    opacity: 0;
+  }
+  95% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.strip {
+  transform-origin: top center;
+}
+.fold {
+  transform-origin: bottom right;
+}
+main:has(#first:checked):not(:has(#second:checked)) .one,
+main:has(#second:checked) .one,
+main:has(#second:checked) .two {
+  animation: none;
+  opacity: 1;
+}
+main:has(#first:checked):not(:has(#second:checked)) .two,
+main:has(#first:checked):not(:has(#second:checked)) .paid,
+main:has(#first:checked):not(:has(#second:checked)) .closed {
+  animation: none;
+  opacity: 0;
+}
+main:has(#first:checked):not(:has(#second:checked)) .open {
+  animation: none;
+  opacity: 1;
+}
+main:has(#first:checked):not(:has(#second:checked)) .sign {
+  animation: none;
+}
+
+.prize {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+main:not(:has(.tickets input:not(:checked))) .prize {
+  opacity: 1;
+}
+
+/* Состояния персонажей, заказов и талонов. */
+@keyframes brush {
+  0%,
+  100% {
+    clip-path: inset(0 100% 0 0);
+  }
+  20%,
+  97% {
+    clip-path: inset(0);
+  }
+}
+section:has(#left-bowl-switch:checked) .left-bowl-art .heat,
+section:has(#right-bowl-switch:checked) .right-bowl-art .heat {
+  opacity: 0;
+  animation: none;
+}
+section:has(#left-dog-switch:checked) .left-dog-art .mv,
+section:has(#right-dog-switch:checked) .right-dog-art .mv,
+section:has(#left-dog-switch:checked) .left-dog-art .bark,
+section:has(#right-dog-switch:checked) .right-dog-art .bark {
+  animation-duration: 0.48s !important;
+}
+section:has(#ticket-1-switch:checked) .ticket-1-art .tear,
+section:has(#ticket-2-switch:checked) .ticket-2-art .tear,
+section:has(#ticket-3-switch:checked) .ticket-3-art .tear,
+section:has(#ticket-4-switch:checked) .ticket-4-art .tear,
+section:has(#ticket-5-switch:checked) .ticket-5-art .tear,
+section:has(#ticket-6-switch:checked) .ticket-6-art .tear {
+  translate: 0 300px;
+  rotate: 12deg;
+}
+section:has(#left-bowl-switch:checked) .left-bowl-art .pour,
+section:has(#right-bowl-switch:checked) .right-bowl-art .pour,
+section:has(#left-bowl-switch:checked) .left-bowl-art .pull,
+section:has(#right-bowl-switch:checked) .right-bowl-art .pull,
+section:has(#left-bowl-switch:checked) .left-bowl-art .fill,
+section:has(#right-bowl-switch:checked) .right-bowl-art .fill {
+  animation: none;
+}
+section:has(#left-bowl-switch:checked) .left-bowl-art .pour,
+section:has(#right-bowl-switch:checked) .right-bowl-art .pour,
+section:has(#left-bowl-switch:checked) .left-bowl-art .fill,
+section:has(#right-bowl-switch:checked) .right-bowl-art .fill,
+section:has(#snack-1-switch:checked) .snack-1-art .snack,
+section:has(#snack-2-switch:checked) .snack-2-art .snack,
+section:has(#snack-3-switch:checked) .snack-3-art .snack,
+section:has(#snack-4-switch:checked) .snack-4-art .snack,
+section:has(#snack-5-switch:checked) .snack-5-art .snack {
+  opacity: 0;
+}
+section:has(#left-bowl-switch:checked) .left-bowl-art .empty,
+section:has(#right-bowl-switch:checked) .right-bowl-art .empty,
+section:has(#snack-1-switch:checked) .snack-1-art .empty,
+section:has(#snack-2-switch:checked) .snack-2-art .empty,
+section:has(#snack-3-switch:checked) .snack-3-art .empty,
+section:has(#snack-4-switch:checked) .snack-4-art .empty,
+section:has(#snack-5-switch:checked) .snack-5-art .empty,
+section:has(#bartender-switch:checked) .bartender-art + text + .answer {
+  opacity: 1;
+}
+section:has(#bottle-1-switch:checked) .bottle-1-art .btl,
+section:has(#bottle-2-switch:checked) .bottle-2-art .btl,
+section:has(#bottle-3-switch:checked) .bottle-3-art .btl,
+section:has(#bottle-4-switch:checked) .bottle-4-art .btl,
+section:has(#bottle-5-switch:checked) .bottle-5-art .btl,
+section:has(#bottle-6-switch:checked) .bottle-6-art .btl,
+section:has(#bottle-7-switch:checked) .bottle-7-art .btl,
+section:has(#bottle-8-switch:checked) .bottle-8-art .btl {
+  animation: none;
+  rotate: 10deg;
+  translate: 0 -15px;
+}
+section:has(#bottle-1-switch:checked) .bottle-1-art .cork,
+section:has(#bottle-2-switch:checked) .bottle-2-art .cork,
+section:has(#bottle-3-switch:checked) .bottle-3-art .cork,
+section:has(#bottle-4-switch:checked) .bottle-4-art .cork,
+section:has(#bottle-5-switch:checked) .bottle-5-art .cork,
+section:has(#bottle-6-switch:checked) .bottle-6-art .cork,
+section:has(#bottle-7-switch:checked) .bottle-7-art .cork,
+section:has(#bottle-8-switch:checked) .bottle-8-art .cork {
+  translate: 0 -20px;
+  animation: none;
+}
+section:has(#bartender-switch:checked) .bartender-art .work,
+section:has(#bartender-switch:checked) .bartender-art .ears,
+section:has(#bartender-switch:checked) .bartender-art .bob {
+  animation-duration: 0.52s !important;
+}
+section:has(#ticket-1-switch:checked) .ticket-1-art .tear,
+section:has(#ticket-2-switch:checked) .ticket-2-art .tear,
+section:has(#ticket-3-switch:checked) .ticket-3-art .tear,
+section:has(#ticket-4-switch:checked) .ticket-4-art .tear,
+section:has(#ticket-5-switch:checked) .ticket-5-art .tear,
+section:has(#ticket-6-switch:checked) .ticket-6-art .tear {
+  opacity: 0;
+  transition:
+    translate 0.55s,
+    rotate 0.55s,
+    opacity 0.25s 0.15s;
+}
+section:has(#snack-1-switch:checked) .snack-1-art .flake,
+section:has(#snack-2-switch:checked) .snack-2-art .flake,
+section:has(#snack-3-switch:checked) .snack-3-art .flake,
+section:has(#snack-4-switch:checked) .snack-4-art .flake,
+section:has(#snack-5-switch:checked) .snack-5-art .flake {
+  animation-delay: 0s !important;
+}
+
+/* Наведение на талон и выбор с клавиатуры. */
+.tickets:has(#ticket-1-switch:is(:hover, :focus-visible)) .ticket-1-art .strip,
+.tickets:has(#ticket-2-switch:is(:hover, :focus-visible)) .ticket-2-art .strip,
+.tickets:has(#ticket-3-switch:is(:hover, :focus-visible)) .ticket-3-art .strip,
+.tickets:has(#ticket-4-switch:is(:hover, :focus-visible)) .ticket-4-art .strip,
+.tickets:has(#ticket-5-switch:is(:hover, :focus-visible)) .ticket-5-art .strip,
+.tickets:has(#ticket-6-switch:is(:hover, :focus-visible)) .ticket-6-art .strip {
+  animation-duration: 0.9s !important;
+}
+
+/* При ручной паузе лай всё равно виден. */
+form:has(#stop:checked) .dogs:has(#left-dog-switch:checked) .left-dog-art .bark,
+form:has(#stop:checked) .dogs:has(#right-dog-switch:checked) .right-dog-art .bark {
+  animation: none;
+  opacity: 1;
+  scale: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  form main * {
+    animation-play-state: paused !important;
+    transition: none !important;
+  }
+  .dogs .bark,
+  .title .fx,
+  .tickets .strip {
+    animation: none !important;
+    opacity: 1;
+  }
+  footer label {
+    display: none;
+  }
+  footer {
+    justify-content: flex-end;
+  }
 }

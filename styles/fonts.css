@@ -1,7 +1,24 @@
-/*
-  Локальные файлы шрифтов будут храниться в папке ../fonts/.
-  После добавления настоящих файлов подключите их здесь через @font-face:
-  укажите font-family, src с относительным путём к файлу,
-  font-weight, font-style и font-display: swap.
-  Пока файлы не добавлены, используются системные шрифты.
-*/
+/* Авторский шрифт «На отрыв» для заголовков. */
+@font-face {
+  font-family: "Tear Off";
+  src: url("../fonts/tear-off.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Oswald";
+  src: url("../fonts/oswald.ttf") format("truetype");
+  font-weight: 200 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Marck Script";
+  src: url("../fonts/marck-script.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

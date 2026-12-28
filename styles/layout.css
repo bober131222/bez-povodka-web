@@ -1,14 +1,192 @@
-/* Базовое расположение элементов страницы. */
-html {
-  min-height: 100%;
-}
-
 body {
-  min-height: 100vh;
+  background: #181516;
+  color: #f7ebd1;
+  font-family: Oswald, sans-serif;
+}
+form {
+  margin: 0;
+}
+main {
+  width: 100%;
+  max-width: none;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-areas: "brand" "title" "dogs" "order" "bar" "taps" "food" "bill" "pay" "tickets" "sign";
+}
+section {
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--ratio);
+  width: 100%;
+  isolation: isolate;
+}
+section > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+input {
+  margin: 0;
+  appearance: none;
+  position: absolute;
+  z-index: 2;
+  cursor: pointer;
+  border: 0;
+  touch-action: manipulation;
+}
+input:focus-visible {
+  outline: 3px dashed white;
+  outline-offset: -5px;
+  box-shadow: inset 0 0 0 7px #152392;
+}
+#second {
+  display: none;
+}
+#first:checked {
+  display: none;
+}
+#first:checked + #second {
+  display: block;
+}
+main:has(#close:checked) .open {
+  animation: none;
+  opacity: 0;
+}
+main:has(#close:checked) .closed {
+  animation: none;
+  opacity: 1;
+}
+main:has(#close:checked) .sign {
+  animation: none;
+}
+.sign {
+  animation: none;
+  transform: none;
+}
+section.sign > svg > g:first-child > .sign {
+  animation: flip 12s infinite;
+}
+main:has(#second:checked, #first:checked, #close:checked) section.sign > svg > g:first-child > .sign {
+  animation: none;
+}
+section.sign {
+  animation: none !important;
+}
+footer {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  padding: 8px 12px;
+  align-items: center;
+  background: #181516;
+  font: 18px "Oswald";
+}
+footer label {
+  position: relative;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+#stop {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+label:has(#stop:checked) span,
+label:not(:has(#stop:checked)) b {
+  display: none;
+}
+form:has(#stop:checked) * {
+  animation-play-state: paused !important;
+}
+footer button {
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
 }
 
-main {
-  flex: 1;
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.brand {
+  grid-area: brand;
+}
+.title {
+  grid-area: title;
+}
+.dogs {
+  grid-area: dogs;
+}
+.order {
+  grid-area: order;
+}
+.bar {
+  grid-area: bar;
+}
+.taps {
+  grid-area: taps;
+}
+.food {
+  grid-area: food;
+}
+.bill {
+  grid-area: bill;
+}
+.pay {
+  grid-area: pay;
+}
+.tickets {
+  grid-area: tickets;
+}
+.sign {
+  grid-area: sign;
+}
+footer button:focus-visible {
+  outline: 3px dashed #ffe749;
+}
+@media (min-width: 600px) {
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar bar" "taps taps" "food food" "bill bill" "pay pay" "tickets tickets" "sign sign";
+  }
+  .title,
+  .dogs {
+    aspect-ratio: 720/395;
+  }
+  .brand,
+  .order,
+  .bill {
+    aspect-ratio: 100/6.5;
+  }
+}
+@media (min-width: 1000px) {
+  .brand,
+  .order,
+  .bill {
+    aspect-ratio: 100/5.6;
+  }
+}
+@media (min-width: 1280px) {
+  main {
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar bar" "taps taps" "food food" "bill bill" "pay tickets" "sign sign";
+  }
+  .pay,
+  .tickets {
+    aspect-ratio: 720/274;
+  }
+}
+@media (min-width: 1440px) {
+  main {
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar taps" "food food" "bill bill" "pay tickets" "sign sign";
+  }
+  .bar,
+  .taps {
+    aspect-ratio: 720/641;
+  }
 }

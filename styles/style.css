@@ -144,73 +144,10 @@
     transform: translate(0px, 0px) rotate(0deg);
   }
 }
-body:has(#split:target) a[href="#split"] {
-  background: #fff257;
-  color: #171715;
-}
-#split0:checked ~ svg .poptotal {
-  opacity: 0;
-}
-#split0:checked ~ svg .popsheet0 > .mv,
-#split0:checked ~ svg .popsheet1 > .mv {
-  animation-duration: 2.55s !important;
-}
-#split0:checked ~ svg .split0 {
-  opacity: 1;
-  scale: 1;
-}
-#split1:checked ~ svg .popguest0 {
-  opacity: 0;
-}
-#split1:checked ~ svg .popSharik .mv {
-  animation-duration: 0.73s !important;
-}
-#split1:checked ~ svg .split1 {
-  opacity: 1;
-  scale: 1;
-}
-#split2:checked ~ svg .popguest1 {
-  opacity: 0;
-}
-#split2:checked ~ svg .popRex .mv {
-  animation-duration: 0.84s !important;
-}
-#split2:checked ~ svg .split2 {
-  opacity: 1;
-  scale: 1;
-}
-#split3:checked ~ svg .popfood0 {
-  opacity: 0;
-}
-#split3:checked ~ svg .split3 {
-  opacity: 1;
-  scale: 1;
-}
-#split4:checked ~ svg .popfood1 {
-  opacity: 0;
-}
-#split4:checked ~ svg .split4 {
-  opacity: 1;
-  scale: 1;
-}
-#split5:checked ~ svg .poppay0 {
-  opacity: 0;
-}
-#split5:checked ~ svg .split5 {
-  opacity: 1;
-  scale: 1;
-}
-#split6:checked ~ svg .poppay1 {
-  opacity: 0;
-}
-#split6:checked ~ svg .split6 {
-  opacity: 1;
-  scale: 1;
-}
 * {
   box-sizing: border-box;
 }
-.fx {
+.effect {
   transform-box: fill-box;
   transform-origin: center;
   animation: var(--a) var(--t) ease-in-out var(--d) infinite;
@@ -242,73 +179,9 @@ body:has(#split:target) a[href="#split"] {
     scale: 1;
   }
 }
-@keyframes wave {
-  0%,
-  100% {
-    scale: 1 0.15;
-  }
-  50% {
-    scale: 1 1;
-  }
-}
-@keyframes spin {
-  to {
-    rotate: 360deg;
-  }
-}
-@keyframes sweep {
-  0%,
-  100% {
-    translate: 0 -44px;
-  }
-  50% {
-    translate: 0 48px;
-  }
-}
 @keyframes line {
   to {
     translate: -720px 0;
-  }
-}
-@keyframes walk {
-  0%,
-  11%,
-  60%,
-  100% {
-    opacity: 0;
-  }
-  12%,
-  44% {
-    opacity: 1;
-  }
-}
-@keyframes wipe {
-  0%,
-  7%,
-  100% {
-    clip-path: inset(0 100% 0 0);
-  }
-  36%,
-  91% {
-    clip-path: inset(0);
-  }
-}
-@keyframes scratch {
-  0%,
-  100% {
-    rotate: -25deg;
-  }
-  16% {
-    rotate: 45deg;
-  }
-  33% {
-    rotate: -18deg;
-  }
-  56% {
-    rotate: 110deg;
-  }
-  74% {
-    rotate: 72deg;
   }
 }
 @keyframes heat {
@@ -339,18 +212,8 @@ body:has(#split:target) a[href="#split"] {
     rotate: 4deg;
   }
 }
-.spin,
 .line {
   animation-timing-function: linear;
-}
-.tone {
-  transform-origin: top right;
-}
-.click {
-  cursor: pointer;
-}
-.click:focus-visible {
-  outline: 5px dashed #f43;
 }
 .tear {
   transition: 0.55s;
@@ -446,17 +309,6 @@ body:has(#split:target) a[href="#split"] {
 }
 
 /* Бармен и бутылки. */
-@keyframes look {
-  0%,
-  35%,
-  100% {
-    translate: -7px 0;
-  }
-  48%,
-  84% {
-    translate: 7px 2px;
-  }
-}
 @keyframes wink {
   0%,
   55%,
@@ -516,35 +368,6 @@ body:has(#split:target) a[href="#split"] {
     rotate: 14deg;
   }
 }
-@keyframes shake {
-  0%,
-  68%,
-  100% {
-    translate: 0 0;
-    rotate: -14deg;
-  }
-  12%,
-  34%,
-  56% {
-    translate: 29px -32px;
-    rotate: 16deg;
-  }
-  23%,
-  45% {
-    translate: -20px 6px;
-    rotate: -28deg;
-  }
-}
-@keyframes ladle {
-  0%,
-  100% {
-    translate: -60px 5px;
-  }
-  50% {
-    translate: 54px -15px;
-    rotate: 17deg;
-  }
-}
 @keyframes bubble {
   0%,
   100% {
@@ -586,21 +409,10 @@ body:has(#split:target) a[href="#split"] {
     rotate: 70deg;
   }
 }
-@keyframes licklip {
-  0%,
-  64%,
-  100% {
-    scale: 1 0.45;
-  }
-  77% {
-    scale: 1 1.1;
-  }
-}
-.licklip,
 .ears {
   transform-origin: top center;
 }
-.btl {
+.bottle {
   transform-origin: bottom center;
 }
 .answer {
@@ -618,10 +430,6 @@ body:has(#split:target) a[href="#split"] {
 .reach,
 .thief,
 .loot,
-.paid,
-.sign,
-.closed,
-.open,
 .ear-1 {
   animation-duration: 12s;
   animation-iteration-count: infinite;
@@ -699,8 +507,15 @@ body:has(#split:target) a[href="#split"] {
   animation: pant 2.4s ease-in-out infinite;
 }
 @keyframes glance {
-  0%, 35%, 100% { translate: -5px 0; }
-  48%, 84% { translate: 4px 2px; }
+  0%,
+  35%,
+  100% {
+    translate: -5px 0;
+  }
+  48%,
+  84% {
+    translate: 4px 2px;
+  }
 }
 @keyframes pant {
   0%,
@@ -824,81 +639,54 @@ body:has(#split:target) a[href="#split"] {
     translate: 252px 0;
   }
 }
+/* Печати на счёте появляются только в ответ на нажатие. */
+.first-print,
+.second-print,
 .paid {
-  animation-name: pay;
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
 }
-.sign {
-  animation-name: flip;
-}
-/* Оплата и вывеска. */
-@keyframes pay {
-  0%,
-  76%,
-  97%,
-  100% {
-    opacity: 0;
-    scale: 1.6;
-  }
-  79%,
-  96% {
-    opacity: 1;
-    scale: 1;
-  }
-}
-@keyframes flip {
-  0%,
-  80%,
-  87%,
-  95%,
-  100% {
-    scale: 1;
-  }
-  83%,
-  98% {
-    scale: 1 0;
-  }
-}
-.closed {
-  animation-name: closed;
-}
-.open {
-  animation-name: open;
-}
-@keyframes closed {
-  0%,
-  82.9%,
-  98.1%,
-  100% {
-    opacity: 0;
-  }
-  83%,
-  98% {
-    opacity: 1;
-  }
-}
-@keyframes open {
-  0%,
-  82.9%,
-  98.1%,
-  100% {
-    opacity: 1;
-  }
-  83%,
-  98% {
-    opacity: 0;
-  }
-}
-main:has(#second:checked) .closed,
-main:has(#second:checked) .paid {
-  animation: none;
+.pay:has(:is(#first, #second):checked) .first-print,
+.pay:has(#second:checked) .second-print,
+.pay:has(#second:checked) .paid {
   opacity: 1;
+  animation: stamp 240ms ease-out;
 }
-main:has(#second:checked) .open {
-  animation: none;
+.pay:has(#second:checked) .paid {
+  animation-delay: 150ms;
+  animation-fill-mode: backwards;
+}
+@keyframes stamp {
+  from {
+    opacity: 0;
+    scale: 1.35;
+  }
+  70% {
+    opacity: 1;
+    scale: 0.94;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+/* Вывеска переключается независимо от счёта. */
+.hanging-sign .closed,
+#close:checked ~ svg .open {
   opacity: 0;
 }
-main:has(#second:checked) .sign {
-  animation: none;
+#close:checked ~ svg .closed {
+  opacity: 1;
+}
+.hanging-sign .sign {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.32s ease;
+}
+#close:checked ~ svg .sign {
+  transform: rotate(-1.5deg);
 }
 main {
   overflow: hidden;
@@ -906,7 +694,7 @@ main {
 .story {
   pointer-events: none;
 }
-.fx.loot {
+.effect.loot {
   animation: grab 12s infinite !important;
 }
 
@@ -935,34 +723,6 @@ main {
   10%,
   70% {
     clip-path: polygon(0 0, 79% 0, 76% 11%, 82% 22%, 74% 36%, 85% 48%, 78% 66%, 86% 72%, 79% 100%, 0 100%);
-  }
-}
-@keyframes print1 {
-  0%,
-  62%,
-  99%,
-  100% {
-    opacity: 0;
-    scale: 1.6;
-  }
-  65%,
-  96% {
-    opacity: 1;
-    scale: 1;
-  }
-}
-@keyframes print2 {
-  0%,
-  70%,
-  99%,
-  100% {
-    opacity: 0;
-    scale: 1.6;
-  }
-  73%,
-  96% {
-    opacity: 1;
-    scale: 1;
   }
 }
 @keyframes strip {
@@ -1035,26 +795,6 @@ main {
 .fold {
   transform-origin: bottom right;
 }
-main:has(#first:checked):not(:has(#second:checked)) .one,
-main:has(#second:checked) .one,
-main:has(#second:checked) .two {
-  animation: none;
-  opacity: 1;
-}
-main:has(#first:checked):not(:has(#second:checked)) .two,
-main:has(#first:checked):not(:has(#second:checked)) .paid,
-main:has(#first:checked):not(:has(#second:checked)) .closed {
-  animation: none;
-  opacity: 0;
-}
-main:has(#first:checked):not(:has(#second:checked)) .open {
-  animation: none;
-  opacity: 1;
-}
-main:has(#first:checked):not(:has(#second:checked)) .sign {
-  animation: none;
-}
-
 .prize {
   opacity: 0;
   transition: opacity 0.3s;
@@ -1079,8 +819,8 @@ section:has(#right-bowl-switch:checked) .right-bowl-art .heat {
   opacity: 0;
   animation: none;
 }
-section:has(#left-dog-switch:checked) .left-dog-art .mv,
-section:has(#right-dog-switch:checked) .right-dog-art .mv,
+section:has(#left-dog-switch:checked) .left-dog-art .movement,
+section:has(#right-dog-switch:checked) .right-dog-art .movement,
 section:has(#left-dog-switch:checked) .left-dog-art .bark,
 section:has(#right-dog-switch:checked) .right-dog-art .bark {
   animation-duration: 0.48s !important;
@@ -1123,14 +863,14 @@ section:has(#snack-5-switch:checked) .snack-5-art .empty,
 section:has(#bartender-switch:checked) .bartender-art + text + .answer {
   opacity: 1;
 }
-section:has(#bottle-1-switch:checked) .bottle-1-art .btl,
-section:has(#bottle-2-switch:checked) .bottle-2-art .btl,
-section:has(#bottle-3-switch:checked) .bottle-3-art .btl,
-section:has(#bottle-4-switch:checked) .bottle-4-art .btl,
-section:has(#bottle-5-switch:checked) .bottle-5-art .btl,
-section:has(#bottle-6-switch:checked) .bottle-6-art .btl,
-section:has(#bottle-7-switch:checked) .bottle-7-art .btl,
-section:has(#bottle-8-switch:checked) .bottle-8-art .btl {
+section:has(#bottle-1-switch:checked) .bottle-1-art .bottle,
+section:has(#bottle-2-switch:checked) .bottle-2-art .bottle,
+section:has(#bottle-3-switch:checked) .bottle-3-art .bottle,
+section:has(#bottle-4-switch:checked) .bottle-4-art .bottle,
+section:has(#bottle-5-switch:checked) .bottle-5-art .bottle,
+section:has(#bottle-6-switch:checked) .bottle-6-art .bottle,
+section:has(#bottle-7-switch:checked) .bottle-7-art .bottle,
+section:has(#bottle-8-switch:checked) .bottle-8-art .bottle {
   animation: none;
   rotate: 10deg;
   translate: 0 -15px;
@@ -1186,8 +926,13 @@ section:has(#snack-5-switch:checked) .snack-5-art .flake {
     animation-play-state: paused !important;
     transition: none !important;
   }
+  .pay .first-print,
+  .pay .second-print,
+  .pay .paid {
+    animation: none !important;
+  }
   .dogs .bark,
-  .title .fx,
+  .title .effect,
   .tickets .strip {
     animation: none !important;
     opacity: 1;

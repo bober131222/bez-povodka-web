@@ -1,0 +1,40 @@
+@media (min-width: 600px) {
+  main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar bar" "taps taps" "food food" "bill bill" "pay pay" "tickets tickets" "sign sign";
+  }
+  .title,
+  .dogs {
+    aspect-ratio: 720/395;
+  }
+  .brand,
+  .order,
+  .bill {
+    aspect-ratio: 100/6.5;
+  }
+}
+@media (min-width: 1000px) {
+  .brand,
+  .order,
+  .bill {
+    aspect-ratio: 100/5.6;
+  }
+}
+@media (min-width: 1280px) {
+  main {
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar bar" "taps taps" "food food" "bill bill" "pay tickets" "sign sign";
+  }
+  .pay,
+  .tickets {
+    aspect-ratio: 720/274;
+  }
+}
+@media (min-width: 1440px) {
+  main {
+    grid-template-areas: "brand brand" "title dogs" "order order" "bar taps" "food food" "bill bill" "pay tickets" "sign sign";
+  }
+  .bar,
+  .taps {
+    aspect-ratio: 720/641;
+  }
+}
